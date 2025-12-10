@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Studio Maia - Booking Policy. Learn about how to book appointments at our Waterford nail studio.">
+    <title>Booking Policy | Studio Maia</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23F6DDE8' rx='20'/><path d='M35 30 Q35 20 45 20 L55 20 Q65 20 65 30 L65 70 Q65 80 55 80 L45 80 Q35 80 35 70 Z' fill='%23D6C9FF' stroke='%234A4A4A' stroke-width='2'/><circle cx='50' cy='45' r='8' fill='%23F7EDE2' opacity='0.6'/></svg>">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #4A4A4A;
+            background-color: #FFFFFF;
+        }
+
+        :root {
+            --blush-pink: #F6DDE8;
+            --white: #FFFFFF;
+            --warm-beige: #F7EDE2;
+            --charcoal: #4A4A4A;
+            --lavender: #D6C9FF;
+        }
+
+        header {
+            background-color: var(--white);
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--charcoal);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--blush-pink), var(--lavender));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--white);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--charcoal);
+            font-weight: 500;
+            transition: color 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: var(--lavender);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        main {
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, #F6DDE8 0%, #F7EDE2 100%);
+            min-height: calc(100vh - 200px);
+        }
+
+        .policy-content {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--charcoal);
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .policy-intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--charcoal);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 3px solid var(--lavender);
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            color: var(--charcoal);
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        ul, ol {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: var(--blush-pink);
+            font-weight: 600;
+            color: var(--charcoal);
+        }
+
+        tr:hover {
+            background-color: #f9f9f9;
+        }
+
+        .highlight {
+            background-color: var(--warm-beige);
+            padding: 1.5rem;
+            border-left: 4px solid var(--lavender);
+            border-radius: 5px;
+            margin: 1.5rem 0;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, var(--blush-pink), var(--lavender));
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .contact-box a {
+            color: white;
+            text-decoration: underline;
+            font-weight: 600;
+        }
+
+        footer {
+            background-color: var(--charcoal);
+            color: var(--white);
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        footer a {
+            color: var(--lavender);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.3rem;
+            }
+
+            .policy-content {
+                padding: 1.5rem;
+            }
+
+            nav ul {
+                gap: 1rem;
+                font-size: 0.85rem;
+            }
+
+            table {
+                font-size: 0.9rem;
+            }
+
+            th, td {
+                padding: 0.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">✨</div>
+                Studio Maia
+            </a>
+            <ul>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#gallery">Gallery</a></li>
+                <li><a href="index.html#booking">Booking</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <div class="policy-content">
+                <h1>📋 Booking Policy</h1>
+                <p class="policy-intro">Last Updated: December 2025</p>
+
+                <h2>How to Book an Appointment</h2>
+                <p>Studio Maia offers flexible booking through multiple convenient channels:</p>
+                <ul>
+                    <li><strong>Online Booking Form</strong> — Visit our website and visit the SumUp Booking Website</li>
+                    <li><strong>Email</strong> — Send booking details to <a href="mailto:studiomaiawd@gmail.com">studiomaiawd@gmail.com</a></li>
+                    <li><strong>Phone/WhatsApp</strong> — Call or text <a href="tel:+353830927427">+353 (83) 092 7427</a></li>
+                    <li><strong>Direct Message</strong> — DM us on <a href="https://instagram.com/studiomaiawd">Instagram</a> or <a href="https://tiktok.com/studiomaiawd">TikTok</a></li>
+                </ul>
+
+                <h2>What to Include When Booking</h2>
+                <ul>
+                    <li>Your full name</li>
+                    <li>Contact email & phone number</li>
+                    <li>Preferred service</li>
+                    <li>Preferred date & time </li>
+                    <li>Select "Pay In Person" For In-Person Payments</li>
+                </ul>
+
+                <h2>Confirmation</h2>
+                <div class="highlight">
+                    <p><strong>Response Time:</strong> I'll confirm your appointment within 24 hours</p>
+                    <p><strong>Payment Method:</strong> Cash or SumUp Card Payment accepted</p>
+                    <p><strong>Remaining Balance:</strong> Due in full on the day of your appointment</p>
+                </div>
+
+                <h2>Appointment Duration & Pricing</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Service</th>
+                            <th>Duration</th>
+                            <th>Approx. Cost</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Gel Polish</td>
+                            <td>45–60 min</td>
+                            <td>€10</td>
+                        </tr>
+                        <tr>
+                            <td>Acrylics (Full Set)</td>
+                            <td>60–120 min</td>
+                            <td>€20</td>
+                        </tr>
+                        <tr>
+                            <td>Gel Extensions</td>
+                            <td>60–120 min</td>
+                            <td>€15</td>
+                        </tr>
+                        <tr>
+                            <td>Nail Art (Simple)</td>
+                            <td>10-20 min</td>
+                            <td>€5</td>
+                        </tr>
+                        <tr>
+                            <td>Nail Art (Complex)</td>
+                            <td>15-30 min</td>
+                            <td>€10</td>
+                        </tr>
+                        <tr>
+                            <td>Nail Removal</td>
+                            <td>20–30 min</td>
+                            <td>€10</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p><em>Pricing is indicative and confirmed upon booking. Custom designs may incur additional charges.</em></p>
+
+                <h2>Studio Location & Access</h2>
+                <ul>
+                    <li><strong>Location Type:</strong> At-home studio</li>
+                    <li><strong>Address:</strong> Provided upon booking confirmation</li>
+                    <li><strong>Parking:</strong> Available on-site</li>
+                    <li><strong>Arrival:</strong> Please arrive 5 minutes early</li>
+                    <li><strong>Accessibility:</strong> Please inform me of any accessibility needs when booking</li>
+                </ul>
+
+                <h2>Before Your Appointment</h2>
+                <h3>✨ Nail Prep</h3>
+                <ul>
+                    <li>Avoid fresh manicures; wait ≥1 week before rebooking</li>
+                    <li>No extreme manual labour 24 hours before appointment</li>
+                </ul>
+
+                <h3>🎨 Design Ideas</h3>
+                <ul>
+                    <li>Bring inspiration photos or Pinterest boards</li>
+                    <li>Describe your vision (colours, style, occasion)</li>
+                    <li>Ask questions—I'm here to make your nail dreams reality!</li>
+                </ul>
+
+                <h3>💪 Health</h3>
+                <ul>
+                    <li>Inform me of any allergies or skin sensitivities</li>
+                    <li>Report existing nail conditions (fungus, damage, brittleness)</li>
+                    <li>Let me know if you're pregnant (affects treatment options)</li>
+                    <li>Disclose any recent nail injuries</li>
+                </ul>
+
+                <div class="contact-box">
+                    <h3 style="color: white; margin-top: 0;">Questions About Booking?</h3>
+                    <p>Get in touch!</p>
+                    <p><a href="mailto:studiomaiawd@gmail.com">studiomaiawd@gmail.com</a> | <a href="tel:+353830927427">+353 (83) 092 7427</a></p>
+                </div>
+
+                <p style="text-align: center; margin-top: 2rem; color: #999; font-size: 0.9rem;">
+                    By booking an appointment with Studio Maia, you acknowledge that you have read and agree to these terms.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Studio Maia. All rights reserved. ✨</p>
+        <p style="margin-top: 1rem;">
+            <a href="booking-policy.html">Booking Policy</a> | 
+            <a href="cancellation-policy.html">Cancellation Policy</a> | 
+            <a href="privacy-policy.html">Privacy Policy</a>
+        </p>
+    </footer>
+</body>
+</html>

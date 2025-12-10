@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Maia - Colour Swatches & Brand Reference</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 2rem;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 0.5rem;
+            color: #4A4A4A;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #999;
+            margin-bottom: 3rem;
+            font-style: italic;
+        }
+
+        /* Colour Swatches Section */
+        .swatches-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .swatch-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .swatch-colour {
+            width: 100%;
+            height: 150px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 1rem;
+        }
+
+        .swatch-colour.light-text {
+            color: #4A4A4A;
+        }
+
+        .swatch-colour.white-text {
+            color: white;
+        }
+
+        .swatch-info {
+            padding: 1.5rem;
+        }
+
+        .swatch-name {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #4A4A4A;
+            margin-bottom: 0.5rem;
+        }
+
+        .swatch-values {
+            font-size: 0.85rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .swatch-values strong {
+            display: block;
+            color: #4A4A4A;
+            font-weight: 600;
+        }
+
+        /* Colour Combinations */
+        .combinations {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 4rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .combinations h2 {
+            color: #4A4A4A;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .combo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .combo-card {
+            border: 2px solid #eee;
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .combo-colours {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            justify-content: center;
+        }
+
+        .combo-colour {
+            width: 60px;
+            height: 60px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .combo-title {
+            font-weight: 600;
+            color: #4A4A4A;
+            margin-bottom: 0.5rem;
+        }
+
+        .combo-use {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* Typography Reference */
+        .typography {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 4rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .typography h2 {
+            color: #4A4A4A;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .typo-example {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: #f9f9f9;
+            border-left: 4px solid #D6C9FF;
+            border-radius: 5px;
+        }
+
+        .typo-label {
+            font-size: 0.85rem;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .typo-example h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .typo-example h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .typo-example h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .typo-example p {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .typo-small {
+            font-size: 0.85rem;
+            margin: 0;
+        }
+
+        /* Quick Reference */
+        .quick-ref {
+            background: linear-gradient(135deg, #F6DDE8, #F7EDE2);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .quick-ref h2 {
+            color: #4A4A4A;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .ref-columns {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .ref-column h3 {
+            color: #4A4A4A;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .ref-column ul {
+            list-style: none;
+        }
+
+        .ref-column li {
+            padding: 0.5rem 0;
+            color: #555;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .ref-column li:last-child {
+            border-bottom: none;
+        }
+
+        .ref-code {
+            font-family: 'Courier New', monospace;
+            background: white;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+            font-size: 0.85rem;
+            color: #D6C9FF;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .typo-example h1 {
+                font-size: 2rem;
+            }
+
+            .typo-example h2 {
+                font-size: 1.5rem;
+            }
+        }
+
+        .print-note {
+            text-align: center;
+            color: #999;
+            font-size: 0.85rem;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #ddd;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .swatch-card,
+            .combinations,
+            .typography,
+            .quick-ref {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Studio Maia — Colour Swatches & Brand Reference</h1>
+        <p class="subtitle">Complete visual and design guidelines for Studio Maia brand</p>
+
+        <!-- Colour Swatches -->
+        <section class="swatches-grid">
+            <div class="swatch-card">
+                <div class="swatch-colour light-text" style="background-color: #F6DDE8;">
+                    #F6DDE8
+                </div>
+                <div class="swatch-info">
+                    <div class="swatch-name">Soft Blush Pink</div>
+                    <div class="swatch-values">
+                        <strong>Primary Brand Colour</strong>
+                        Hex: #F6DDE8<br>
+                        RGB: 246, 221, 232<br>
+                        CMYK: 0, 10, 6, 3
+                    </div>
+                </div>
+            </div>
+
+            <div class="swatch-card">
+                <div class="swatch-colour light-text" style="background-color: #FFFFFF; border: 1px solid #ddd;">
+                    #FFFFFF
+                </div>
+                <div class="swatch-info">
+                    <div class="swatch-name">White</div>
+                    <div class="swatch-values">
+                        <strong>Main Background</strong>
+                        Hex: #FFFFFF<br>
+                        RGB: 255, 255, 255<br>
+                        CMYK: 0, 0, 0, 0
+                    </div>
+                </div>
+            </div>
+
+            <div class="swatch-card">
+                <div class="swatch-colour light-text" style="background-color: #F7EDE2;">
+                    #F7EDE2
+                </div>
+                <div class="swatch-info">
+                    <div class="swatch-name">Warm Beige</div>
+                    <div class="swatch-values">
+                        <strong>Secondary Background</strong>
+                        Hex: #F7EDE2<br>
+                        RGB: 247, 237, 226<br>
+                        CMYK: 0, 4, 8, 3
+                    </div>
+                </div>
+            </div>
+
+            <div class="swatch-card">
+                <div class="swatch-colour white-text" style="background-color: #4A4A4A;">
+                    #4A4A4A
+                </div>
+                <div class="swatch-info">
+                    <div class="swatch-name">Charcoal Grey</div>
+                    <div class="swatch-values">
+                        <strong>Primary Text & Headings</strong>
+                        Hex: #4A4A4A<br>
+                        RGB: 74, 74, 74<br>
+                        CMYK: 0, 0, 0, 71
+                    </div>
+                </div>
+            </div>
+
+            <div class="swatch-card">
+                <div class="swatch-colour light-text" style="background-color: #D6C9FF;">
+                    #D6C9FF
+                </div>
+                <div class="swatch-info">
+                    <div class="swatch-name">Lavender Purple</div>
+                    <div class="swatch-values">
+                        <strong>Primary Accent Colour</strong>
+                        Hex: #D6C9FF<br>
+                        RGB: 214, 201, 255<br>
+                        CMYK: 16, 21, 0, 0
+                    </div>
+                </div>
+            </div>
+
+            <div class="swatch-card">
+                <div class="swatch-colour white-text" style="background: linear-gradient(135deg, #F6DDE8, #D6C9FF);">
+                    Gradient
+                </div>
+                <div class="swatch-info">
+                    <div class="swatch-name">Primary Gradient</div>
+                    <div class="swatch-values">
+                        <strong>Blush → Lavender</strong>
+                        From: #F6DDE8<br>
+                        To: #D6C9FF<br>
+                        Angle: 135deg
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Colour Combinations -->
+        <section class="combinations">
+            <h2>🎯 Recommended Colour Combinations</h2>
+            <div class="combo-grid">
+                <div class="combo-card">
+                    <div class="combo-colours">
+                        <div class="combo-colour" style="background-color: #F6DDE8;"></div>
+                        <div class="combo-colour" style="background-color: #D6C9FF;"></div>
+                        <div class="combo-colour" style="background-color: #4A4A4A;"></div>
+                    </div>
+                    <div class="combo-title">Primary Palette</div>
+                    <div class="combo-use">Blush + Lavender + Charcoal<br>Hero sections, CTAs</div>
+                </div>
+
+                <div class="combo-card">
+                    <div class="combo-colours">
+                        <div class="combo-colour" style="background-color: #FFFFFF;"></div>
+                        <div class="combo-colour" style="background-color: #D6C9FF;"></div>
+                        <div class="combo-colour" style="background-color: #4A4A4A;"></div>
+                    </div>
+                    <div class="combo-title">Classic Combo</div>
+                    <div class="combo-use">White + Lavender + Charcoal<br>Cards, sections, buttons</div>
+                </div>
+
+                <div class="combo-card">
+                    <div class="combo-colours">
+                        <div class="combo-colour" style="background-color: #F7EDE2;"></div>
+                        <div class="combo-colour" style="background-color: #F6DDE8;"></div>
+                        <div class="combo-colour" style="background-color: #4A4A4A;"></div>
+                    </div>
+                    <div class="combo-title">Warm Minimal</div>
+                    <div class="combo-use">Beige + Blush + Charcoal<br>Section backgrounds</div>
+                </div>
+
+                <div class="combo-card">
+                    <div class="combo-colours">
+                        <div class="combo-colour" style="background: linear-gradient(135deg, #F6DDE8, #D6C9FF);"></div>
+                        <div class="combo-colour" style="background-color: #FFFFFF;"></div>
+                        <div class="combo-colour" style="background-color: #4A4A4A;"></div>
+                    </div>
+                    <div class="combo-title">Gradient Focus</div>
+                    <div class="combo-use">Gradient + White + Text<br>Buttons, hero sections</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Typography -->
+        <section class="typography">
+            <h2>📝 Typography Reference</h2>
+            
+            <div class="typo-example">
+                <div class="typo-label">H1 — Main Heading (3.5rem, 700 Bold)</div>
+                <h1>Studio Maia</h1>
+            </div>
+
+            <div class="typo-example">
+                <div class="typo-label">H2 — Section Heading (2.5rem, 700 Bold)</div>
+                <h2>About Maia & The Studio</h2>
+            </div>
+
+            <div class="typo-example">
+                <div class="typo-label">H3 — Subheading (1.5rem, 700 Bold)</div>
+                <h3>Gel Polish</h3>
+            </div>
+
+            <div class="typo-example">
+                <div class="typo-label">Body Text (1rem, 400 Regular, line-height 1.6)</div>
+                <p>Studio Maia was born from my passion for nail art and a dream to create a warm, welcoming space where creativity comes to life. I'm a fully trained, experienced nail technician with a love for colour, design, and making people feel amazing about their nails.</p>
+            </div>
+
+            <div class="typo-example">
+                <div class="typo-label">Small Text / Captions (0.85rem)</div>
+                <p class="typo-small">Full address provided upon booking confirmation. Parking available on-site.</p>
+            </div>
+
+            <div style="margin-top: 2rem; padding: 1.5rem; background: #f0e0d5; border-radius: 8px; text-align: center;">
+                <strong style="color: #4A4A4A;">Font Stack:</strong><br>
+                <code style="color: #4A4A4A;">font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;</code>
+            </div>
+        </section>
+
+        <!-- Quick Reference -->
+        <section class="quick-ref">
+            <h2>⚡ Quick Reference Guide</h2>
+            <div class="ref-columns">
+                <div class="ref-column">
+                    <h3>Colour Usage</h3>
+                    <ul>
+                        <li><strong>Primary Actions:</strong> <span class="ref-code">#D6C9FF</span></li>
+                        <li><strong>Main Text:</strong> <span class="ref-code">#4A4A4A</span></li>
+                        <li><strong>Primary BG:</strong> <span class="ref-code">#F6DDE8</span></li>
+                        <li><strong>Secondary BG:</strong> <span class="ref-code">#F7EDE2</span></li>
+                        <li><strong>Accents:</strong> <span class="ref-code">#D6C9FF</span></li>
+                    </ul>
+                </div>
+
+                <div class="ref-column">
+                    <h3>Design Elements</h3>
+                    <ul>
+                        <li>✨ Rounded corners (8–20px)</li>
+                        <li>🎨 Soft shadows (0 4px 15px)</li>
+                        <li>💜 Gradient: 135deg angle</li>
+                        <li>📱 Mobile-first responsive</li>
+                        <li>⚡ Smooth animations 0.3s</li>
+                    </ul>
+                </div>
+
+                <div class="ref-column">
+                    <h3>Brand Values</h3>
+                    <ul>
+                        <li>💅 Cute & bubbly</li>
+                        <li>🎨 Artistic & creative</li>
+                        <li>💕 Warm & welcoming</li>
+                        <li>👑 Professional quality</li>
+                        <li>✨ Modern aesthetic</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="print-note">
+            💡 <strong>Tip:</strong> Print this page to create a physical brand reference guide. Save as PDF for digital archives.
+        </div>
+    </div>
+</body>
+</html>

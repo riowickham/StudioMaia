@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Studio Maia - Cancellation Policy. Learn about cancellation and rescheduling terms.">
+    <title>Cancellation Policy | Studio Maia</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23F6DDE8' rx='20'/><path d='M35 30 Q35 20 45 20 L55 20 Q65 20 65 30 L65 70 Q65 80 55 80 L45 80 Q35 80 35 70 Z' fill='%23D6C9FF' stroke='%234A4A4A' stroke-width='2'/><circle cx='50' cy='45' r='8' fill='%23F7EDE2' opacity='0.6'/></svg>">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #4A4A4A;
+            background-color: #FFFFFF;
+        }
+
+        :root {
+            --blush-pink: #F6DDE8;
+            --white: #FFFFFF;
+            --warm-beige: #F7EDE2;
+            --charcoal: #4A4A4A;
+            --lavender: #D6C9FF;
+        }
+
+        header {
+            background-color: var(--white);
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--charcoal);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--blush-pink), var(--lavender));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--white);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--charcoal);
+            font-weight: 500;
+            transition: color 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: var(--lavender);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        main {
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, #F6DDE8 0%, #F7EDE2 100%);
+            min-height: calc(100vh - 200px);
+        }
+
+        .policy-content {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--charcoal);
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .policy-intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--charcoal);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 3px solid var(--lavender);
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            color: var(--charcoal);
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        ul, ol {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+        }
+
+        .policy-card {
+            background: white;
+            border: 2px solid var(--lavender);
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .policy-card strong {
+            color: var(--lavender);
+            display: block;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .policy-card.good {
+            background: linear-gradient(135deg, rgba(214, 201, 255, 0.1), rgba(246, 221, 232, 0.1));
+            border-color: #8FD7A5;
+        }
+
+        .policy-card.bad {
+            background: linear-gradient(135deg, rgba(255, 200, 200, 0.1), rgba(255, 200, 200, 0.1));
+            border-color: #FF6B6B;
+        }
+
+        .highlight {
+            background-color: var(--warm-beige);
+            padding: 1.5rem;
+            border-left: 4px solid var(--lavender);
+            border-radius: 5px;
+            margin: 1.5rem 0;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, var(--blush-pink), var(--lavender));
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .contact-box a {
+            color: white;
+            text-decoration: underline;
+            font-weight: 600;
+        }
+
+        footer {
+            background-color: var(--charcoal);
+            color: var(--white);
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        footer a {
+            color: var(--lavender);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.3rem;
+            }
+
+            .policy-content {
+                padding: 1.5rem;
+            }
+
+            nav ul {
+                gap: 1rem;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">✨</div>
+                Studio Maia
+            </a>
+            <ul>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#gallery">Gallery</a></li>
+                <li><a href="index.html#booking">Booking</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <div class="policy-content">
+                <h1>🚫 Cancellation & Rescheduling Policy</h1>
+                <p class="policy-intro">Fair, transparent terms for everyone</p>
+
+                <h2>Cancellation Terms</h2>
+                <p>Studio Maia operates on a clear cancellation policy to ensure respect for appointment slots and fair business practices for everyone.</p>
+
+                <div class="policy-card good">
+                    <strong>✅ Cancellation up to 48 hours before appointment</strong>
+                    <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                        <li>No questions asked</li>
+                        <li>Simple communication appreciated</li>
+                    </ul>
+                </div>
+
+                <div class="policy-card">
+                    <strong>⚠️ Late Cancellation (24–48 hours before appointment)</strong>
+                    <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                        <li>Can reschedule for future date</li>
+                        <li>Loss of appointment slot</li>
+                    </ul>
+                </div>
+
+                <div class="policy-card bad">
+                    <strong>❌ No-show or Last-Minute Cancellation (less than 24 hours)</strong>
+                    <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                        <li><strong>Full appointment cost charged</strong></li>
+                        <li>Appointment slot lost</li>
+                        <li>Future bookings may require full pre-payment</li>
+                    </ul>
+                </div>
+
+                <h3>Multiple No-Shows</h3>
+                <p>After 2 consecutive no-shows, future bookings may require full pre-payment. Deposits will be charged.</p>
+
+                <h2>Rescheduling</h2>
+                <p>Need to move your appointment? No problem! I'm flexible and accommodating.</p>
+
+                <ul>
+                    <li><strong>Free rescheduling:</strong> With 48+ hours notice</li>
+                    <li><strong>Contact method:</strong> Email <a href="mailto:studiomaiawd@gmail.com">studiomaiawd@gmail.com</a> or call/DM immediately</li>
+                    <li><strong>Availability:</strong> Earliest available slot offered (based on calendar)</li>
+                </ul>
+
+                <h2>Special Circumstances</h2>
+
+                <h3>🤒 If You're Unwell or Sick</h3>
+                <div class="highlight">
+                    <p><strong>Please reschedule immediately</strong> for health & safety reasons</p>
+                    <p>Contagious conditions = automatic reschedule with no penalty</p>
+                </div>
+
+                <h3>🚨 Emergency Situations</h3>
+                <p>Contact immediately if something unexpected arises. We'll work together to find a solution. Compassion & flexibility applied on a case-by-case basis.</p>
+
+                <h3>🌧️ Bad Weather or Access Issues</h3>
+                <p>Studio is at-home; severe weather may affect access. If bad weather prevents travel, I'll contact you & offer a free reschedule.</p>
+
+                <h3>💪 Illness or Personal Emergencies on My End</h3>
+                <p>If I need to cancel:</p>
+                <ul>
+                    <li>You'll be notified ASAP</li>
+                    <li>Full refund + priority rebooking offered</li>
+                    <li>Alternative technician recommendations provided if needed</li>
+                </ul>
+
+                <h2>Payment & Refund Policy</h2>
+
+                <h3>Payment Methods Accepted</h3>
+                <ul>
+                    <li>💳 <strong>Cash</strong> (preferred)</li>
+                    <li>🏦 <strong>Bank Transfer</strong></li>
+                    <li>📱 <strong>Mobile Payment</strong> (Apple Pay, Google Pay)</li>
+                </ul>
+
+                <h3>Payment Timing</h3>
+                <ul>
+                    <li><strong>Balance:</strong> Due in full on day of service (before or after appointment)</li>
+                    <li><strong>Invoices:</strong> Receipt provided via email upon request</li>
+                </ul>
+
+                <h3>Refund Policy</h3>
+                <ul>
+                    <li><strong>Balance:</strong> Refundable if I cancel appointment</li>
+                </ul>
+
+                <h2>How to Cancel or Reschedule</h2>
+                <div class="highlight">
+                    <p><strong>📧 Email:</strong> <a href="mailto:studiomaiawd@gmail.com">studiomaiawd@gmail.com</a></p>
+                    <p><strong>📱 Phone/WhatsApp:</strong> <a href="tel:+353833108942">+353 (83) 310 8942</a></p>
+                    <p><strong>💬 Instagram:</strong> <a href="https://instagram.com/studiomaiawd">@studiomaiawd</a></p>
+                    <p><strong>🎵 TikTok:</strong> <a href="https://tiktok.com/@studiomaiawd">@studiomaiawd</a></p>
+                    <p style="margin-top: 1rem; font-weight: 600;">Contact as soon as possible for best results!</p>
+                </div>
+
+                <h2>Client Expectations</h2>
+
+                <h3>During Cancellation</h3>
+                <ul>
+                    <li>Clear, honest communication appreciated</li>
+                    <li>Provide reason if possible (but not required)</li>
+                    <li>Reschedule promptly if cancelling late</li>
+                </ul>
+
+                <h3>Dispute Resolution</h3>
+                <p>If you're unhappy with a cancellation decision:</p>
+                <ol>
+                    <li>Email me with details & explanation</li>
+                    <li>I'll respond within 48 hours</li>
+                    <li>Fair resolution will be reached</li>
+                    <li>I value our relationship & your feedback!</li>
+                </ol>
+
+                <div class="contact-box">
+                    <h3 style="color: white; margin-top: 0;">Questions About Cancellation?</h3>
+                    <p>Get in touch anytime!</p>
+                    <p><a href="mailto:studiomaiawd@gmail.com">studiomaiawd@gmail.com</a> | <a href="tel:+353833108942">+353 (83) 310 8942</a></p>
+                </div>
+
+                <h2>Quick Reference</h2>
+                <table style="width: 100%; text-align: left; border-collapse: collapse; margin: 1.5rem 0;">
+                    <thead>
+                        <tr style="background-color: var(--blush-pink);">
+                            <th style="padding: 1rem; border-bottom: 2px solid var(--lavender);">Timeframe</th>
+                            <th style="padding: 1rem; border-bottom: 2px solid var(--lavender);">Refund Status</th>
+                            <th style="padding: 1rem; border-bottom: 2px solid var(--lavender);">Can Reschedule</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 1rem; border-bottom: 1px solid #ddd;">48+ hours notice</td>
+                            <td style="padding: 1rem; border-bottom: 1px solid #ddd;">✅ Full refund</td>
+                            <td style="padding: 1rem; border-bottom: 1px solid #ddd;">✅ Yes, free</td>
+                        </tr>
+                        <tr style="background-color: #f9f9f9;">
+                            <td style="padding: 1rem; border-bottom: 1px solid #ddd;">24–48 hours</td>
+                            <td style="padding: 1rem; border-bottom: 1px solid #ddd;">✅ Yes, reschedule</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 1rem; border-bottom: 1px solid #ddd;">no-show</td>
+                            <td style="padding: 1rem; border-bottom: 1px solid #ddd;">❌ Full charge</td>
+                            <td style="padding: 1rem; border-bottom: 1px solid #ddd;">⚠️ May require pre-pay</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p style="text-align: center; margin-top: 2rem; color: #999; font-size: 0.9rem;">
+                    By booking an appointment with Studio Maia, you acknowledge that you have read and agree to these terms.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Studio Maia. All rights reserved. ✨</p>
+        <p style="margin-top: 1rem;">
+            <a href="booking-policy.html">Booking Policy</a> | 
+            <a href="cancellation-policy.html">Cancellation Policy</a> | 
+            <a href="privacy-policy.html">Privacy Policy</a>
+        </p>
+    </footer>
+</body>
+</html>
